@@ -1,6 +1,6 @@
 # 🤖✨ Domain-Specialized AI Assistant
 
-Welcome to your very own **Domain-Specific AI Buddy**! 🎉 This assistant only knows *one* thing — the domain you pick! It answers your questions with 🧠 smarts if they’re related, or simply says **"Irrelevant"** if not. No fuss, no rambling.
+Welcome to your very own **Domain-Specific AI Buddy**! 🎉 This assistant only knows *one* thing - the domain you pick! It answers your questions with 🧠 smarts if they’re related, or simply says **"Irrelevant"** if not. No fuss, no rambling.
 
 ---
 
